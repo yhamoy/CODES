@@ -1,0 +1,11 @@
+Image ID,Annotated objects,Object categories,Modified
+46872,6,"car, person, truck",no (original COCO image)
+48555,6,"horse, person",no (original COCO image)
+51309,4,horse,no (original COCO image)
+117719,18,"bottle, cup, person, wine glass",no (original COCO image)
+248400,4,"bowl, person, pizza, potted plant",no (original COCO image)
+252294,5,"bed, cup, person",no (original COCO image)
+377239,6,"bottle, handbag, person, umbrella",no (original COCO image)
+403584,9,"person, surfboard",no (original COCO image)
+449432,17,"backpack, boat, bus, handbag, person, suitcase",no (original COCO image)
+494863,2,train,no (original COCO image)

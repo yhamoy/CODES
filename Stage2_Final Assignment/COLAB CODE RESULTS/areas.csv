@@ -1,0 +1,11 @@
+Image ID,Seed,Generation model,Generation prompt,Source object,Output target,CLIPSeg query,CLIPSeg threshold,Source %,Target %,Target in edit region %
+42296,44,stable-diffusion-v1-5/stable-diffusion-inpainting,'' (empty),bear,Hybrid figure,a toy,0.2,17.61,14.29,6.19
+70048,43,stable-diffusion-v1-5/stable-diffusion-inpainting,'' (empty),cup,Utensil cluster,cutlery,0.4,15.15,6.9,6.9
+80274,45,stable-diffusion-v1-5/stable-diffusion-inpainting,'' (empty),elephant,Elephant,an elephant,0.4,11.59,15.93,5.43
+292330,45,stable-diffusion-v1-5/stable-diffusion-inpainting,'' (empty),dog,Player,a person,0.4,25.37,5.11,5.08
+311303,43,stable-diffusion-v1-5/stable-diffusion-inpainting,'' (empty),cup,Figure and base,a small white cup,0.4,24.0,5.62,5.62
+318114,43,stable-diffusion-v1-5/stable-diffusion-inpainting,'' (empty),cup,Patterned vessel,a black can with white text,0.4,15.42,15.46,15.14
+318238,45,stable-diffusion-v1-5/stable-diffusion-inpainting,'' (empty),dog,Black dog,a black dog,0.4,21.65,16.67,8.19
+335450,43,stable-diffusion-v1-5/stable-diffusion-inpainting,'' (empty),horse,Rider,a rider,0.2,17.26,4.66,4.61
+452891,44,stable-diffusion-v1-5/stable-diffusion-inpainting,'' (empty),dog,Metal assembly,a metal machine part,0.4,29.54,10.82,10.76
+467776,42,stable-diffusion-v1-5/stable-diffusion-inpainting,'' (empty),cow,Two figures,a person,0.4,12.49,6.61,6.41

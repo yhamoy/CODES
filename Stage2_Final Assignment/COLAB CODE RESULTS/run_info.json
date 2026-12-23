@@ -1,0 +1,99 @@
+{
+  "generation_model": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+  "generation_model_revision": "8a4288a76071f7280aedbdb3253bdb9e9d5d84bb",
+  "pipeline": "StableDiffusionInpaintPipeline",
+  "scheduler": "DDIMScheduler",
+  "prompt": "",
+  "negative_prompt": "",
+  "num_inference_steps": 30,
+  "guidance_scale": 7.5,
+  "strength": 1.0,
+  "seeds": [
+    42,
+    43,
+    44,
+    45
+  ],
+  "precision": "torch.float16",
+  "mask_dilation": "5 iterations, 3x3 square kernel",
+  "segmentation_model": "CIDAS/clipseg-rd64-refined",
+  "selected": {
+    "42296": {
+      "seed": 44,
+      "label": "Hybrid figure",
+      "clipseg_query": "a toy",
+      "clipseg_threshold": 0.2
+    },
+    "70048": {
+      "seed": 43,
+      "label": "Utensil cluster",
+      "clipseg_query": "cutlery",
+      "clipseg_threshold": 0.4
+    },
+    "80274": {
+      "seed": 45,
+      "label": "Elephant",
+      "clipseg_query": "an elephant",
+      "clipseg_threshold": 0.4
+    },
+    "292330": {
+      "seed": 45,
+      "label": "Player",
+      "clipseg_query": "a person",
+      "clipseg_threshold": 0.4
+    },
+    "311303": {
+      "seed": 43,
+      "label": "Figure and base",
+      "clipseg_query": "a small white cup",
+      "clipseg_threshold": 0.4
+    },
+    "318114": {
+      "seed": 43,
+      "label": "Patterned vessel",
+      "clipseg_query": "a black can with white text",
+      "clipseg_threshold": 0.4
+    },
+    "318238": {
+      "seed": 45,
+      "label": "Black dog",
+      "clipseg_query": "a black dog",
+      "clipseg_threshold": 0.4
+    },
+    "335450": {
+      "seed": 43,
+      "label": "Rider",
+      "clipseg_query": "a rider",
+      "clipseg_threshold": 0.2
+    },
+    "452891": {
+      "seed": 44,
+      "label": "Metal assembly",
+      "clipseg_query": "a metal machine part",
+      "clipseg_threshold": 0.4
+    },
+    "467776": {
+      "seed": 42,
+      "label": "Two figures",
+      "clipseg_query": "a person",
+      "clipseg_threshold": 0.4
+    }
+  },
+  "control_image_ids": [
+    46872,
+    48555,
+    51309,
+    117719,
+    248400,
+    252294,
+    377239,
+    403584,
+    449432,
+    494863
+  ],
+  "control_selection": "random draw with seed 42 among val2017 images with >= 2 annotated objects",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "diffusers": "0.43.0",
+  "transformers": "5.24.1"
+}
